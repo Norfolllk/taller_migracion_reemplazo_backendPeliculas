@@ -1,0 +1,19 @@
+# Dependencias
+node_modules/
+
+# Variables de entorno
+.env
+.env*.local
+
+# Compilación y código generado (Prisma / TypeScript)
+dist/
+src/generated/
+generated/prisma/
+
+# Herramientas de IA y editores
+.agents/
+.claude/
+.windsurf/
+.cursor/
+.devin/
+skills-lock.json
