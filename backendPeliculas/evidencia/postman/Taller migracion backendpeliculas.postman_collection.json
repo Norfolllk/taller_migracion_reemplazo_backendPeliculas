@@ -1,0 +1,359 @@
+{
+  "info": {
+    "_postman_id": "c911ddb8-3aea-43f3-b6c5-26c6a6b63cd7",
+    "name": "Taller migracion backendpeliculas",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "54305261",
+    "_collection_link": "https://go.postman.co/collection/54305261-c911ddb8-3aea-43f3-b6c5-26c6a6b63cd7?source=collection_link"
+  },
+  "item": [
+    {
+      "name": "Perfil",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{json_web_token_0wn8}}",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:3000/api/auth/perfil",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "api",
+            "auth",
+            "perfil"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Registrar",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{json_web_token_0tw9}}",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"username\": \"norfolk\",\r\n    \"password\": \"123456\",\r\n    \"rol\": \"ADMIN\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:3000/api/auth/backendpeliculas/registrar",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "api",
+            "auth",
+            "backendpeliculas",
+            "registrar"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Login",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"username\": \"norfolk\",\r\n    \"password\": \"123456\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:3000/api/auth/login",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "api",
+            "auth",
+            "login"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Listar Fotos",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{json_web_token_12h0}}",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:3000/api/auth/backendpeliculas",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "api",
+            "auth",
+            "backendpeliculas"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Preview Fotos",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{json_web_token_12h0}}",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "GET",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": ""
+        },
+        "url": {
+          "raw": "http://localhost:3000/api/auth/backendpeliculas/1/foto",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "api",
+            "auth",
+            "backendpeliculas",
+            "1",
+            "foto"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Data  Pelicula",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{json_web_token_0m1v}}",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "PUT",
+        "header": [],
+        "body": {
+          "mode": "formdata",
+          "formdata": [
+            {
+              "key": "titulo",
+              "type": "text",
+              "uuid": "57d7d7b5-5ece-4182-bddc-b077007a2890",
+              "value": "Volver al futuro II"
+            },
+            {
+              "key": "director",
+              "type": "text",
+              "uuid": "34e79beb-9d5f-413f-9736-9ee27bdc6588",
+              "value": "Robert Zemeckis"
+            },
+            {
+              "key": "file",
+              "type": "file",
+              "uuid": "f9695bc0-081a-4755-9a62-180e1517384f",
+              "src": "/D:/Norfolk/Descargas/VOLVERFUTURO2.jpg"
+            }
+          ]
+        },
+        "url": {
+          "raw": "http://localhost:3000/api/auth/backendpeliculas/1",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "api",
+            "auth",
+            "backendpeliculas",
+            "1"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Eliminar",
+      "request": {
+        "method": "DELETE",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:3000/api/auth/backendpeliculas/1",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "api",
+            "auth",
+            "backendpeliculas",
+            "1"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Logout",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:3000/api/auth/logout",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "api",
+            "auth",
+            "logout"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Registrar Pelicula",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{json_web_token_0m1v}}",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "formdata",
+          "formdata": [
+            {
+              "key": "file",
+              "type": "file",
+              "uuid": "64bfb3fb-5d51-44d2-a43f-f3762427a9c3",
+              "src": "/D:/Norfolk/Descargas/VOLVERFUTURO2.jpg"
+            },
+            {
+              "key": "titulo",
+              "type": "text",
+              "uuid": "5467cfd7-54ba-4b9d-9e70-6cad7ca272f1",
+              "value": "Volver al futuro 2"
+            },
+            {
+              "key": "director",
+              "type": "text",
+              "uuid": "41d73f36-8cce-413e-8a7c-6483607cd95b",
+              "value": "Robert Zemeckis"
+            }
+          ]
+        },
+        "url": {
+          "raw": "http://localhost:3000/api/auth/backendpeliculas/registrar",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "api",
+            "auth",
+            "backendpeliculas",
+            "registrar"
+          ]
+        }
+      },
+      "response": []
+    }
+  ],
+  "variable": [
+    {
+      "key": "json_web_token_0tw9",
+      "secret": true
+    },
+    {
+      "key": "json_web_token_12h0",
+      "secret": true
+    },
+    {
+      "key": "json_web_token_0m1v",
+      "secret": true
+    },
+    {
+      "key": "auth_secret_0ey0",
+      "secret": true
+    },
+    {
+      "key": "json_web_token_0wn8",
+      "secret": true
+    }
+  ]
+}

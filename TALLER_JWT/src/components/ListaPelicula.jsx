@@ -12,7 +12,7 @@ function ListaPelicula({ peliculas, onRefresh, onEditClick }) {
     const descargarFotos = async () => {
       for (const pelicula of peliculas) {
         try {
-          const res = await fetch(`${API_BASE_URL}/auth/peliculas/${pelicula.id}/foto`, {
+          const res = await fetch(`${API_BASE_URL}/auth/backendpeliculas/${pelicula.id}/foto`, {
             headers: { Authorization: `Bearer ${token}` },
           });
           if (res.ok) {
@@ -41,7 +41,7 @@ function ListaPelicula({ peliculas, onRefresh, onEditClick }) {
     if (!window.confirm("¿Seguro que deseas eliminar esta película?")) return;
 
     try {
-      const res = await fetch(`${API_BASE_URL}/auth/peliculas/${id}`, {
+      const res = await fetch(`${API_BASE_URL}/auth/backendpeliculas/${id}`, {
         method: "DELETE",
         headers: { Authorization: `Bearer ${token}` },
       });

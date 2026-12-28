@@ -24,7 +24,7 @@ function GestionPelicula() {
   // GET: carga el listado (sin fotos)
   const cargarPeliculas = useCallback(async () => {
     try {
-      const res = await fetch(`${API_BASE_URL}/auth/peliculas`, {
+      const res = await fetch(`${API_BASE_URL}/auth/backendpeliculas`, {
         headers: { Authorization: `Bearer ${token}` },
       });
       if (!res.ok) throw new Error("No se pudo descargar el listado");
@@ -57,7 +57,7 @@ function GestionPelicula() {
     formData.append("director", director);
 
     try {
-      const res = await fetch(`${API_BASE_URL}/auth/peliculas/registrar`, {
+      const res = await fetch(`${API_BASE_URL}/auth/backendpeliculas/registrar`, {
         method: "POST",
         headers: { Authorization: `Bearer ${token}` },
         body: formData,
@@ -97,7 +97,7 @@ function GestionPelicula() {
     }
 
     try {
-      const res = await fetch(`${API_BASE_URL}/auth/peliculas/${peliculaEditando.id}`, {
+      const res = await fetch(`${API_BASE_URL}/auth/backendpeliculas/${peliculaEditando.id}`, {
         method: "PUT",
         headers: { Authorization: `Bearer ${token}` },
         body: formData,
