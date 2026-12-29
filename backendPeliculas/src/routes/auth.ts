@@ -102,6 +102,8 @@ router.post("/login", login);
  *         description: Sesión cerrada
  */
 router.post("/logout", logout);
+
+// Protegidas (anyRequest().authenticated())
 /**
  * @swagger
  * /api/auth/perfil:
